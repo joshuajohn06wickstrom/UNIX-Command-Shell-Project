@@ -21,6 +21,15 @@ int main(void){
             break;
         }
         line[strcspn(line, "\n")] = '\0';
+        /* Splitting into words/commands */
+        int n = 0;
+        char *tok = strtok(line, " \t");
+        while (tok != NULL && n < MAX_ARGS - 1){
+            args[n++] = tok;
+            tok = strtok(NULL, " \t");
+        }
+        args[n] = NULL;
+        
         
 
 
