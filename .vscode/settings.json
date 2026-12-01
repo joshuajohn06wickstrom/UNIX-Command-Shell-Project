@@ -1,0 +1,5 @@
+{
+    "editor.inlayHints.enabled": "off",
+    "editor.parameterHints.enabled": false,
+    "editor.parameterHints.cycle": false
+}
